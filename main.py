@@ -98,7 +98,6 @@ class LazyValidator(QMainWindow):
 
         # Schema selection
         self.schema_selector = QComboBox()
-        self.schema_selector.setPlaceholderText("-- Select a Schema --")
 
         self.schema_selector.addItems(
             [
@@ -108,7 +107,7 @@ class LazyValidator(QMainWindow):
             ]
         )
 
-        self.schema_selector.setCurrentIndex(-1)
+        self.schema_selector.setCurrentText("camt.053 V08")
 
         main_layout.addWidget(self.schema_selector)
 
