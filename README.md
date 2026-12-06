@@ -61,7 +61,7 @@ pip install -r requirements.txt
 python main.py
 ```
 
-> [!note] Note:
+> Note:
 > The auto-updater is automatically skipped when running unbundled from source.
 
 ---
