@@ -2,6 +2,8 @@
 
 A lightweight macOS desktop application built with **PySide6** and **lxml** for fast offline validation of ISO 20022 XML files (`camt.053` and `pain.001`) against official XSD schemas.
 
+![Screenshot of the Lazy Validator.app](preview.png)
+
 ## Features
 
 - **Drag & Drop Queue:** Drop multiple `.xml` files directly into the window or select them via file dialog.
