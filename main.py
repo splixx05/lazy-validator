@@ -60,7 +60,7 @@ class LazyValidator(QMainWindow):
         super().__init__()
 
         self.setWindowTitle("Lazy Validator")
-        self.setMinimumSize(600, 600)
+        self.setMinimumSize(500, 900)
         self.setWindowIcon(QIcon(str(LOGO_PATH)))
 
         self.setup_ui()
