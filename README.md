@@ -29,6 +29,7 @@ LazyValidator/
 │   ├── camt053V8.xsd
 │   └── pain001V9.xsd
 ├── build.sh                 # Local PyInstaller build & install script
+├── deinstall.sh             # Local uninstall & build cleanup script
 ├── Lazy Validator.spec      # PyInstaller macOS .app bundle configuration
 ├── main.py                  # PySide6 GUI & application entry point
 ├── requirements.txt         # Python dependencies
@@ -66,20 +67,29 @@ python main.py
 
 ---
 
-## Building Locally (macOS)
+## Building & Uninstalling Locally (macOS)
 
-To build Lazy Validator.app locally and install it into /Applications:
+To build `Lazy Validator.app` locally and install it into `/Applications`:
 
 ```bash
 chmod +x build.sh
 ./build.sh
 ```
 
+To uninstall `Lazy Validator.app` from `/Applications` and remove local build artifacts (`build/` and `dist/`):
+
+```bash
+chmod +x deinstall.sh
+./deinstall.sh
+```
+
+---
+
 ## Releasing a New Version (GitHub Actions)
 
-Releases are built automatically on macOS runners whenever a version tag (v*) is pushed:
+Releases are built automatically on macOS runners whenever a version tag (`v*`) is pushed:
 
-1. Update APP_VERSION in version.py (e.g. "1.0.1").
+1. Update `APP_VERSION` in `version.py` (e.g. `"1.0.1"`).
 2. Commit and push the matching Git tag:
 
 ```bash
